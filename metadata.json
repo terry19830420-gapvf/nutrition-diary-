@@ -1,0 +1,6 @@
+{
+  "name": "食記營養師",
+  "description": "個人化飲食與營養追蹤 Android App，支援拍照辨識餐點與多語言菜單分析、每日維生素礦物質與 Omega 脂肪酸計算、月曆歷史回溯、每週缺口趨勢與本機備份。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
